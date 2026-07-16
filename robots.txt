@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://laespanolarus.ru/sitemap.xml
